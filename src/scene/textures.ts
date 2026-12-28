@@ -51,7 +51,61 @@ function loadImageEl(url: string): Promise<HTMLImageElement> {
   });
 }
 
-/** cut black backgrounds to alpha (feathered luminance key) + build opacity mask */
+/**
+ * Subject alpha for a black-background plate.
+ * The old luminance key punched holes through dark clothing because
+ * interior blacks look identical to the background. Instead we flood
+ * the background from the image borders through near-black pixels
+ * only: true background is reachable from the frame edge, while dark
+ * parts of the figure enclosed by brighter pixels stay opaque. If
+ * the flood swallows most of the frame (a leak through a robe that
+ * touches the border), fall back to the luminance key.
+ */
+function subjectAlpha(data: Uint8ClampedArray, w: number, h: number): Uint8ClampedArray {
+  const n = w * h;
+  const lum = new Uint8Array(n);
+  for (let p = 0; p < n; p++) {
+    const i = p * 4;
+    const m = data[i] > data[i + 1] ? data[i] : data[i + 1];
+    lum[p] = m > data[i + 2] ? m : data[i + 2];
+  }
+  const BG = 30;
+  const bg = new Uint8Array(n);
+  const stack: number[] = [];
+  const seed = (p: number) => {
+    if (!bg[p] && lum[p] < BG) { bg[p] = 1; stack.push(p); }
+  };
+  for (let x = 0; x < w; x++) { seed(x); seed((h - 1) * w + x); }
+  for (let y = 0; y < h; y++) { seed(y * w); seed(y * w + w - 1); }
+  let flooded = 0;
+  while (stack.length) {
+    const p = stack.pop()!;
+    flooded++;
+    const x = p % w;
+    if (x > 0) seed(p - 1);
+    if (x < w - 1) seed(p + 1);
+    if (p >= w) seed(p - w);
+    if (p < n - w) seed(p + w);
+  }
+  const alpha = new Uint8ClampedArray(n);
+  if (flooded > n * 0.7) {
+    for (let p = 0; p < n; p++) {
+      const m = lum[p];
+      alpha[p] = m <= 12 ? 0 : Math.min(255, (m - 12) * 8);
+    }
+    return alpha;
+  }
+  for (let p = 0; p < n; p++) {
+    if (bg[p]) { alpha[p] = 0; continue; }
+    const x = p % w;
+    const edge = (x > 0 && bg[p - 1] === 1) || (x < w - 1 && bg[p + 1] === 1) ||
+      (p >= w && bg[p - w] === 1) || (p < n - w && bg[p + w] === 1);
+    alpha[p] = edge ? Math.max(48, Math.min(255, lum[p] * 4 + 48)) : 255;
+  }
+  return alpha;
+}
+
+/** cut black backgrounds to alpha (border flood-fill, hole-proof) */
 export function makeCutoutCanvas(img: HTMLImageElement, maxSize = 1024): HTMLCanvasElement {
   const scale = Math.min(1, maxSize / Math.max(img.naturalWidth, img.naturalHeight));
   const w = Math.max(2, Math.round(img.naturalWidth * scale));
@@ -60,11 +114,8 @@ export function makeCutoutCanvas(img: HTMLImageElement, maxSize = 1024): HTMLCan
   ctx.drawImage(img, 0, 0, w, h);
   const data = ctx.getImageData(0, 0, w, h);
   const px = data.data;
-  for (let i = 0; i < px.length; i += 4) {
-    const m = Math.max(px[i], px[i + 1], px[i + 2]);
-    const a = m <= 12 ? 0 : Math.max(0, Math.min(255, (m - 12) * 8));
-    px[i + 3] = Math.min(px[i + 3], a);
-  }
+  const alpha = subjectAlpha(px, w, h);
+  for (let p = 0; p < w * h; p++) px[p * 4 + 3] = Math.min(px[p * 4 + 3], alpha[p]);
   ctx.putImageData(data, 0, 0);
   return c;
 }
@@ -77,9 +128,9 @@ export function makeMaskCanvas(img: HTMLImageElement, maxSize = 1024): HTMLCanva
   ctx.drawImage(img, 0, 0, w, h);
   const data = ctx.getImageData(0, 0, w, h);
   const px = data.data;
-  for (let i = 0; i < px.length; i += 4) {
-    const m = Math.max(px[i], px[i + 1], px[i + 2]);
-    const a = m <= 12 ? 0 : Math.max(0, Math.min(255, (m - 12) * 8));
+  const alpha = subjectAlpha(px, w, h);
+  for (let p = 0; p < w * h; p++) {
+    const i = p * 4, a = alpha[p];
     px[i] = a; px[i + 1] = a; px[i + 2] = a; px[i + 3] = 255;
   }
   ctx.putImageData(data, 0, 0);
