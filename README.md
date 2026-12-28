@@ -105,11 +105,11 @@ Design notes worth knowing:
   `range` instead of `distance`, `Texture(url, scene)` argument order,
   shadows via `shadowGenerator.addShadowCaster` (no per-mesh `castShadow`),
   `receiveShadows` (plural), `Light.range`, `HemisphericLight.diffuse`.
-- **Files shipped**: zero audio. 63 illustration plates ship as WebP under
+- **Files shipped**: zero audio. 63 illustration plates ship as JPG under
   `src/assets/` (AI-generated for this game): 8 enemies, the chamber
   backdrop, the card back, and all 24 cards. `textures.ts` still keeps a
   tinted-crop fallback as a safety net, but every card now loads its own
-  plate from `src/assets/cards/<cardId>.webp`.
+  plate from `src/assets/cards/<cardId>.jpg`.
 
 ## Theme & inspiration — Vermis
 
