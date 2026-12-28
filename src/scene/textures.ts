@@ -8,18 +8,18 @@ import { hashString, mulberry32 } from "../game/types";
 /*  bestiary art. Enemy plates are black-keyed into cutout sprites.   */
 /* ------------------------------------------------------------------ */
 
-const cardModules = import.meta.glob("../assets/cards/*.jpg", {
+const cardModules = import.meta.glob("../assets/cards/*.{jpg,webp}", {
   eager: true, query: "?url", import: "default",
 }) as Record<string, string>;
-const enemyModules = import.meta.glob("../assets/enemies/*.jpg", {
+const enemyModules = import.meta.glob("../assets/enemies/*.{jpg,webp}", {
   eager: true, query: "?url", import: "default",
 }) as Record<string, string>;
-const chamberModules = import.meta.glob("../assets/chamber.jpg", {
+const chamberModules = import.meta.glob("../assets/chamber.{jpg,webp}", {
   eager: true, query: "?url", import: "default",
 }) as Record<string, string>;
 export const CHAMBER_URL: string | undefined = Object.values(chamberModules)[0];
 
-const cardBackModules = import.meta.glob("../assets/card_back.jpg", {
+const cardBackModules = import.meta.glob("../assets/card_back.{jpg,webp}", {
   eager: true, query: "?url", import: "default",
 }) as Record<string, string>;
 export const CARD_BACK_URL: string | undefined = Object.values(cardBackModules)[0];
