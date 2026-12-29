@@ -7,9 +7,12 @@
 - Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
   (легендарки, одна на колоду)
-- Тема «ВИКТОРИАНСКАЯ» закрыта пользователем: больше не делать. Остальные темы можно.
-- ОБНОВЛЕНИЯ пластин: новые версии кладутся рядом с суффиксом _new
-  (hero_guardian_new.jpg и т.д.), оригиналы НЕ перезаписывать.
+- Тема «ВИКТОРИАНСКАЯ» закрыта пользователем: больше не делать. Остальные темы можно,
+  КРОМЕ удалённых пользователем: русалки/сирены, балерина, пиратки — больше не делать.
+  Детали удалений: docs/DELETED_PLATES.md
+- ОБЛАСТЬ: королевы — самые эстетичные по мнению пользователя, делать ещё.
+- ОБНОВЛЕНИЯ пластин: новые версии кладутся рядом с суффиксом _new;
+  после принятия версии ОРИГИНАЛ УДАЛЯЕТСЯ (место не занимать), см. DELETED_PLATES.md.
 - Пол-фигуры (по пояс) и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию перегенерировать.
   Особо проверять большие пальцы (уроки hero_kneeling, hero_sage — считать пальцы).
@@ -18,23 +21,25 @@
   Безопасно: ладонь плашмя, поддержка снизу, рука на бедре, свободные руки, сжатые кулаки.
 - Реклайн-сцены: генератор норовит уйти в ландшафт — проверять identify,
   ступни прятать под тканью.
-- ТЕКУЩАЯ ЭСТЕТИКА (по фидбеку пользователя): супер-гига гипертрофированный бюст,
-  обе лямки сползли с обоих плеч, ткань сползшая сильнее (как hero_cassandra),
-  НО лица спокойные/довольные/игривые — без страдальческих гримас.
-  Кадр ближе: по бёдра / в полтела. Мимики — провокационные и разные:
+- ТЕКУЩАЯ ЭСТЕТИКА: супер-гига гипертрофированный бюст, обе лямки сползли с обоих плеч,
+  ткань сползшая сильнее (как hero_cassandra), НО лица спокойные/довольные/игривые —
+  без страдальческих гримас. Кадр ближе: по бёдра / в полтела.
+- ИНДИВИДУАЛЬНОСТЬ ЛИЦ (важно): каждая героиня — со своими чертами: пышные губы,
+  родинка у губ/на щеке/подбородке, веснушки, ямочки, тяжёлые веки, шрам через бровь,
+  прямые/дугообразные брови, разный нос и причёска. Мимики провокационные и разные:
   поднятая бровь, подмигивание, язычок у губы, прикушенная губа, взгляд исподлобья,
-  кокетливый полуприкрытый взгляд, смех. Образцы: hero_martina, hero_verina,
-  hero_eudokia, hero_tahmina, hero_helen, hero_antigone, hero_cleopatra,
-  hero_sanhaja, hero_ariadne, hero_dihya v2, hero_guardian_new, hero_kneeling_new,
-  hero_lampkeeper_new, hero_sage_new, hero_zenobia, hero_roxana, hero_tamar.
-- Армянские принцессы (новая тема): hero_tigranuhi, hero_ani; hero_khosrovidukht —
-  ОТЛОЖЕНА (фильтр + лимит ходов), мягкая формулировка готова в коммите f2a4857-варианте ниже.
+  кокетливый полуприкрытый взгляд, смех, довольное «о». Образцы: hero_tamar,
+  hero_martina, hero_verina, hero_eudokia, hero_tahmina, hero_helen, hero_antigone,
+  hero_cleopatra, hero_sanhaja, hero_ariadne, hero_guardian_new, hero_kneeling_new,
+  hero_lampkeeper_new, hero_sage_new, hero_zenobia, hero_roxana, hero_tigranuhi,
+  hero_ani, hero_khosrovidukht, hero_semiramis, hero_boudica, hero_maeve,
+  hero_tomyris, hero_bathsheba, hero_esther, hero_melisende, hero_urraca, hero_kunigunde.
+- Армянские принцессы: hero_tigranuhi, hero_ani, hero_khosrovidukht.
 - Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
-  hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
-  Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
-  мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз.
-  Лица разнообразны по национальностям. Одежда цельная, без лоскутов.
-  Позы живые (реклины, шаг, жест, танец), воинственность — дозированно.
+  hero_proud, hero_warwidow; любимая пользователя — hero_fortune, hero_tamar.
+  Акцент форм: гипертрофированный вытянутый бюст, мягкая плоть (без «гор мышц»).
+  Ракурсы в основном бок/три-четверть/уровень глаз. Лица разнообразны по национальностям.
+  Одежда цельная, без лоскутов. Позы живые (реклины, шаг, жест, танец).
 
 ## Состав (подсчёт на момент записи)
 - Карт в src/assets/cards/: 251
@@ -89,9 +94,11 @@ hero_aztec.jpg
 hero_baker.jpg
 hero_barbarian.jpg
 hero_barmaid.jpg
+hero_bathsheba.jpg
 hero_bazaar.jpg
 hero_beekeeper.jpg
 hero_beequeen.jpg
+hero_boudica.jpg
 hero_byzant.jpg
 hero_captain.jpg
 hero_cartographer.jpg
@@ -109,7 +116,6 @@ hero_courtesan.jpg
 hero_crane.jpg
 hero_crowqueen.jpg
 hero_dahomey.jpg
-hero_dancer.jpg
 hero_dealer.jpg
 hero_dice.jpg
 hero_dihya.jpg
@@ -122,6 +128,7 @@ hero_dubious.jpg
 hero_duchess.jpg
 hero_duelist.jpg
 hero_egypt.jpg
+hero_esther.jpg
 hero_eudokia.jpg
 hero_fanlady.jpg
 hero_fence.jpg
@@ -138,7 +145,6 @@ hero_goblin.jpg
 hero_gorgon.jpg
 hero_gravedigger.jpg
 hero_greece.jpg
-hero_guardian.jpg
 hero_guardian_new.jpg
 hero_harpy.jpg
 hero_headsman.jpg
@@ -155,13 +161,13 @@ hero_irene.jpg
 hero_jester.jpg
 hero_kahina.jpg
 hero_keykeeper.jpg
+hero_khosrovidukht.jpg
 hero_kimonosmug.jpg
 hero_king.jpg
-hero_kneeling.jpg
 hero_kneeling_new.jpg
+hero_kunigunde.jpg
 hero_labrys.jpg
 hero_lamia.jpg
-hero_lampkeeper.jpg
 hero_lampkeeper_new.jpg
 hero_lamplighter.jpg
 hero_laugh.jpg
@@ -170,14 +176,15 @@ hero_levitator.jpg
 hero_lifter.jpg
 hero_lilyqueen.jpg
 hero_lookout.jpg
+hero_maeve.jpg
 hero_marble.jpg
 hero_marigold.jpg
 hero_martina.jpg
 hero_mason.jpg
 hero_matriarch.jpg
+hero_melisende.jpg
 hero_mender.jpg
 hero_merchant.jpg
-hero_mermaid.jpg
 hero_mirth.jpg
 hero_mongol.jpg
 hero_moon.jpg
@@ -200,7 +207,6 @@ hero_pensive.jpg
 hero_persian.jpg
 hero_pilot.jpg
 hero_piper.jpg
-hero_pirate.jpg
 hero_plague.jpg
 hero_poet.jpg
 hero_pout.jpg
@@ -217,8 +223,6 @@ hero_rome.jpg
 hero_rose.jpg
 hero_rower.jpg
 hero_roxana.jpg
-hero_rusalka.jpg
-hero_sage.jpg
 hero_sage_new.jpg
 hero_sanhaja.jpg
 hero_savanna.jpg
@@ -226,12 +230,11 @@ hero_scared.jpg
 hero_scholar.jpg
 hero_scribe.jpg
 hero_sealkeeper.jpg
-hero_seasinger.jpg
 hero_seductress.jpg
+hero_semiramis.jpg
 hero_shahbanu.jpg
 hero_sheba.jpg
 hero_shrine.jpg
-hero_siren.jpg
 hero_sistrum.jpg
 hero_snakegoddess.jpg
 hero_sneeze.jpg
@@ -251,8 +254,10 @@ hero_thrower.jpg
 hero_tigranuhi.jpg
 hero_tin_hinan.jpg
 hero_tinker.jpg
+hero_tomyris.jpg
 hero_torchbearer.jpg
 hero_tuareg.jpg
+hero_urraca.jpg
 hero_valkyrie.jpg
 hero_vampbride.jpg
 hero_vampire.jpg
@@ -309,6 +314,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+f6ba855 art: _new updates (guardian/kneeling/lampkeeper/sage) + Armenian princesses + provocative faces
 f2a4857 art: slipped-drapery calm batch, cropped at thighs (10 plates verified)
 9a8c138 art: third fix valkyrie/onna (real grip) + shahbanu portrait + cassandra fists + Byzantium/Berbers
 926076c art: fix valkyrie/onna hands + Persia/Berber/Byzantium/Greece juicy poses
@@ -333,4 +339,3 @@ ea69a24 art: black-background hero series (foil-ready figures)
 2d176f9 art: dedupe goblin helmets & doll, wave-2 heroes
 cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
 8b61194 art: back to plain JPEG at full resolution, untouched
-29a2a09 art: restore full resolution everywhere (undo 720px downscale)

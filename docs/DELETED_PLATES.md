@@ -1,0 +1,22 @@
+# DELETED PLATES — что удалено из src/assets/cards/ (2026-12-25)
+
+По прямому указанию пользователя. Пользователь сообщил, что сохранил
+копии себе сам. Все файлы также остаются доступными в истории git
+(предыдущие коммиты ветки arena/69ff8cb2-lacurada) и могут быть
+восстановлены в любой момент.
+
+## Заменены версиями _new (оригиналы удалены, рабочие _new на месте)
+- hero_guardian.jpg    -> заменён hero_guardian_new.jpg
+- hero_kneeling.jpg    -> заменён hero_kneeling_new.jpg
+- hero_lampkeeper.jpg  -> заменён hero_lampkeeper_new.jpg
+- hero_sage.jpg        -> заменён hero_sage_new.jpg
+
+## Удалены по темам (русалки, балерина, пиратки)
+- hero_rusalka.jpg
+- hero_mermaid.jpg
+- hero_siren.jpg
+- hero_seasinger.jpg
+- hero_dancer.jpg      (балерина)
+- hero_pirate.jpg      (пиратка)
+
+Итого удалено файлов: 10. Колода карт после чистки и новой партии королев: см. docs/ART_INDEX.md
