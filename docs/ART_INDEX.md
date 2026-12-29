@@ -8,18 +8,27 @@
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
   (легендарки, одна на колоду)
 - Тема «ВИКТОРИАНСКАЯ» закрыта пользователем: больше не делать. Остальные темы можно.
+- ОБНОВЛЕНИЯ пластин: новые версии кладутся рядом с суффиксом _new
+  (hero_guardian_new.jpg и т.д.), оригиналы НЕ перезаписывать.
 - Пол-фигуры (по пояс) и обрезанные по бёдра допустимы наравне с ростовыми
-- Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию/реквизит перегенерировать
+- Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию перегенерировать.
+  Особо проверять большие пальцы (уроки hero_kneeling, hero_sage — считать пальцы).
 - Оружие в руках: настоящий хват у бедра/талии (древко вертикально, тычок на земле) — ОК.
   Оружие просто стоит само без опоры («висит») — НЕТ. Не вешать руку на верх древка.
   Безопасно: ладонь плашмя, поддержка снизу, рука на бедре, свободные руки, сжатые кулаки.
 - Реклайн-сцены: генератор норовит уйти в ландшафт — проверять identify,
   ступни прятать под тканью.
-- НАПРАВЛЕНИЕ (текущее, по фидбеку пользователя): ткань сползшая сильнее, как у
-  hero_cassandra (плечо + низкое декольте), НО лица спокойные/довольные/игривые —
-  БЕЗ страдальческих и экстатических гримас. Кадр ближе: по бёдра / в полтела.
-  Лучшие образцы: hero_martina, hero_verina, hero_eudokia, hero_tahmina,
-  hero_helen, hero_antigone, hero_cleopatra, hero_sanhaja, hero_ariadne, hero_dihya v2.
+- ТЕКУЩАЯ ЭСТЕТИКА (по фидбеку пользователя): супер-гига гипертрофированный бюст,
+  обе лямки сползли с обоих плеч, ткань сползшая сильнее (как hero_cassandra),
+  НО лица спокойные/довольные/игривые — без страдальческих гримас.
+  Кадр ближе: по бёдра / в полтела. Мимики — провокационные и разные:
+  поднятая бровь, подмигивание, язычок у губы, прикушенная губа, взгляд исподлобья,
+  кокетливый полуприкрытый взгляд, смех. Образцы: hero_martina, hero_verina,
+  hero_eudokia, hero_tahmina, hero_helen, hero_antigone, hero_cleopatra,
+  hero_sanhaja, hero_ariadne, hero_dihya v2, hero_guardian_new, hero_kneeling_new,
+  hero_lampkeeper_new, hero_sage_new, hero_zenobia, hero_roxana, hero_tamar.
+- Армянские принцессы (новая тема): hero_tigranuhi, hero_ani; hero_khosrovidukht —
+  ОТЛОЖЕНА (фильтр + лимит ходов), мягкая формулировка готова в коммите f2a4857-варианте ниже.
 - Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
   hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
   Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
@@ -28,8 +37,8 @@
   Позы живые (реклины, шаг, жест, танец), воинственность — дозированно.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 242
-- Из них hero_*.jpg: 189
+- Карт в src/assets/cards/: 251
+- Из них hero_*.jpg: 198
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -71,6 +80,7 @@ hero_amphora.jpg
 hero_anahita.jpg
 hero_andes.jpg
 hero_angel.jpg
+hero_ani.jpg
 hero_antigone.jpg
 hero_antiquarian.jpg
 hero_archer.jpg
@@ -129,6 +139,7 @@ hero_gorgon.jpg
 hero_gravedigger.jpg
 hero_greece.jpg
 hero_guardian.jpg
+hero_guardian_new.jpg
 hero_harpy.jpg
 hero_headsman.jpg
 hero_healer.jpg
@@ -147,9 +158,11 @@ hero_keykeeper.jpg
 hero_kimonosmug.jpg
 hero_king.jpg
 hero_kneeling.jpg
+hero_kneeling_new.jpg
 hero_labrys.jpg
 hero_lamia.jpg
 hero_lampkeeper.jpg
+hero_lampkeeper_new.jpg
 hero_lamplighter.jpg
 hero_laugh.jpg
 hero_leanin.jpg
@@ -203,8 +216,10 @@ hero_rifiya.jpg
 hero_rome.jpg
 hero_rose.jpg
 hero_rower.jpg
+hero_roxana.jpg
 hero_rusalka.jpg
 hero_sage.jpg
+hero_sage_new.jpg
 hero_sanhaja.jpg
 hero_savanna.jpg
 hero_scared.jpg
@@ -229,9 +244,11 @@ hero_stench.jpg
 hero_steppe.jpg
 hero_sultana.jpg
 hero_tahmina.jpg
+hero_tamar.jpg
 hero_tea.jpg
 hero_tease.jpg
 hero_thrower.jpg
+hero_tigranuhi.jpg
 hero_tin_hinan.jpg
 hero_tinker.jpg
 hero_torchbearer.jpg
@@ -253,6 +270,7 @@ hero_witchqueen.jpg
 hero_wormview.jpg
 hero_yawn.jpg
 hero_yoke.jpg
+hero_zenobia.jpg
 hero_zoe.jpg
 immortal_blade.jpg
 knight_serpent.jpg
@@ -291,6 +309,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+f2a4857 art: slipped-drapery calm batch, cropped at thighs (10 plates verified)
 9a8c138 art: third fix valkyrie/onna (real grip) + shahbanu portrait + cassandra fists + Byzantium/Berbers
 926076c art: fix valkyrie/onna hands + Persia/Berber/Byzantium/Greece juicy poses
 d3167a7 art: world cultures batch (10 plates verified)
@@ -315,4 +334,3 @@ ea69a24 art: black-background hero series (foil-ready figures)
 cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
 8b61194 art: back to plain JPEG at full resolution, untouched
 29a2a09 art: restore full resolution everywhere (undo 720px downscale)
-931f206 art: 10 new deck plates + convert all artwork to WebP (32MB -> 15MB)
