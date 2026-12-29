@@ -19,8 +19,8 @@
   Одежда цельная, без лоскутов; оборки дозированно.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 210
-- Из них hero_*.jpg: 157
+- Карт в src/assets/cards/: 220
+- Из них hero_*.jpg: 167
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -57,6 +57,7 @@ green_sun.jpg
 guidebook_map.jpg
 hemlet_pit.jpg
 hero_alchemist.jpg
+hero_amazigh.jpg
 hero_amphora.jpg
 hero_andes.jpg
 hero_angel.jpg
@@ -83,6 +84,7 @@ hero_cooper.jpg
 hero_courtesan.jpg
 hero_crane.jpg
 hero_crowqueen.jpg
+hero_dahomey.jpg
 hero_dancer.jpg
 hero_dealer.jpg
 hero_dice.jpg
@@ -144,13 +146,16 @@ hero_mender.jpg
 hero_merchant.jpg
 hero_mermaid.jpg
 hero_mirth.jpg
+hero_mongol.jpg
 hero_moon.jpg
 hero_moonpriest.jpg
 hero_mothmadonna.jpg
+hero_mudang.jpg
 hero_necromancer.jpg
 hero_nightqueen.jpg
 hero_nord.jpg
 hero_odalisque.jpg
+hero_onna.jpg
 hero_overlook.jpg
 hero_overseer.jpg
 hero_paladin.jpg
@@ -158,12 +163,14 @@ hero_pauper.jpg
 hero_pearl.jpg
 hero_pearlqueen.jpg
 hero_pensive.jpg
+hero_persian.jpg
 hero_pilot.jpg
 hero_piper.jpg
 hero_pirate.jpg
 hero_plague.jpg
 hero_poet.jpg
 hero_pout.jpg
+hero_priestess.jpg
 hero_proud.jpg
 hero_reader.jpg
 hero_reaper.jpg
@@ -173,12 +180,14 @@ hero_renaiss.jpg
 hero_rome.jpg
 hero_rose.jpg
 hero_rower.jpg
+hero_rusalka.jpg
 hero_sage.jpg
 hero_savanna.jpg
 hero_scared.jpg
 hero_scholar.jpg
 hero_scribe.jpg
 hero_sealkeeper.jpg
+hero_seasinger.jpg
 hero_seductress.jpg
 hero_sheba.jpg
 hero_shrine.jpg
@@ -198,6 +207,7 @@ hero_tease.jpg
 hero_thrower.jpg
 hero_tinker.jpg
 hero_torchbearer.jpg
+hero_valkyrie.jpg
 hero_vampbride.jpg
 hero_vampire.jpg
 hero_vault.jpg
