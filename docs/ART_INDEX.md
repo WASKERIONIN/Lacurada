@@ -4,27 +4,30 @@
 не пересматривая старые пластины глазами без необходимости.
 
 - Ветка: arena/69ff8cb2-lacurada (PR #1), всё нижеописанное уже запушено туда
-- Формат: JPG, полное разрешение, БЕЗ перекодировки и урезания (решение пользователя)
+- Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
   (легендарки, одна на колоду)
 - Тема «ВИКТОРИАНСКАЯ» закрыта пользователем («её довольно много уже»): больше не делать.
   Остальные ранее использованные темы можно продолжать.
 - Пол-фигуры (по пояс) допустимы наравне с ростовыми пластинами
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию/реквизит перегенерировать
-- Руки на оружие: НЕ вешать руку на древко/рукоять — оружие стоит само, руки пустые
-  (урок hero_valkyrie/hero_onna v1). Безопасно: ладонь плашмя, поддержка снизу,
-  рука на бедре, свободные руки в воздухе.
+- Оружие в руках: настоящий хват у бедра/талии (древко вертикально, тычок на земле) — ОК.
+  Оружие просто стоит само без опоры («висит») — НЕТ (урок valkyrie/onna v2).
+  Не вешать руку на верх древка. Безопасно: ладонь плашмя, поддержка снизу,
+  рука на бедре, свободные руки, сжатые кулаки (прячут пальцы).
+- Реклайн-сцены: генератор норовит уйти в ландшафт — проверять identify,
+  ступни прятать под тканью (урок hero_shahbanu v1: ландшафт + 4 пальца на ноге).
 - Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
   hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
   Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
-  мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз,
-  низких «снизу» поменьше. Лица разнообразны по национальностям и мимике.
-  Одежда цельная, без лоскутов; оборки дозированно. Позы: живые и динамичные
-  (реклины, шаг, жест, танец, экстаз), не статичные стойки.
+  мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз.
+  Лица разнообразны по национальностям и мимике. Одежда цельная, без лоскутов.
+  Позы живые и динамичные (реклины, шаг, жест, танец, экстаз).
+  Византия: пользователю зашёл «сползший» момент ткани с плеча (pulcheria) — делать ещё.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 228
-- Из них hero_*.jpg: 175
+- Карт в src/assets/cards/: 233
+- Из них hero_*.jpg: 180
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -94,6 +97,7 @@ hero_dahomey.jpg
 hero_dancer.jpg
 hero_dealer.jpg
 hero_dice.jpg
+hero_dihya.jpg
 hero_diver.jpg
 hero_dizzy.jpg
 hero_doll.jpg
@@ -129,6 +133,7 @@ hero_hornblower.jpg
 hero_housekeeper.jpg
 hero_hunchback.jpg
 hero_huntress.jpg
+hero_irene.jpg
 hero_jester.jpg
 hero_kahina.jpg
 hero_keykeeper.jpg
@@ -186,6 +191,7 @@ hero_reaper.jpg
 hero_regent.jpg
 hero_reliquary.jpg
 hero_renaiss.jpg
+hero_rifiya.jpg
 hero_rome.jpg
 hero_rose.jpg
 hero_rower.jpg
@@ -205,6 +211,7 @@ hero_siren.jpg
 hero_sistrum.jpg
 hero_snakegoddess.jpg
 hero_sneeze.jpg
+hero_sofia.jpg
 hero_sorceress.jpg
 hero_sovereign.jpg
 hero_spark.jpg
@@ -218,6 +225,7 @@ hero_thrower.jpg
 hero_tin_hinan.jpg
 hero_tinker.jpg
 hero_torchbearer.jpg
+hero_tuareg.jpg
 hero_valkyrie.jpg
 hero_vampbride.jpg
 hero_vampire.jpg
@@ -272,6 +280,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+926076c art: fix valkyrie/onna hands + Persia/Berber/Byzantium/Greece juicy poses
 d3167a7 art: world cultures batch (10 plates verified)
 b5669f6 art: recovered eras/everyday batch (10 plates verified)
 0c8a935 art: eras batch + half-body plates (10 plates verified)
@@ -296,4 +305,3 @@ cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
 29a2a09 art: restore full resolution everywhere (undo 720px downscale)
 931f206 art: 10 new deck plates + convert all artwork to WebP (32MB -> 15MB)
 0462442 art: regenerate Closed Eyes (no hands in frame) + 9 new deck plates
-3c3f345 art: 10 new card plates for the extended deck + hole-proof enemy masks
