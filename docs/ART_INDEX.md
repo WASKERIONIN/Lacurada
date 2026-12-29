@@ -1,0 +1,277 @@
+# LACURADA — опись сделанного арта (RECORD)
+
+Этот файл — краткий реестр уже готовой графики. Дальше работать по нему,
+не пересматривая старые пластины глазами без необходимости.
+
+- Ветка: arena/69ff8cb2-lacurada (PR #1), всё нижеописанное уже запушено туда
+- Формат: JPG, полное разрешение, БЕЗ перекодировки и урезания (решение пользователя)
+- Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
+  (легендарки, одна на колоду)
+- Тема «ВИКТОРИАНСКАЯ» закрыта пользователем («её довольно много уже»): больше не делать.
+  Остальные ранее использованные темы можно продолжать.
+- Пол-фигуры (по пояс) допустимы наравне с ростовыми пластинами
+- Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию/реквизит перегенерировать
+- Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
+  hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
+  Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
+  мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз,
+  низких «снизу» поменьше. Лица разнообразны по национальностям и мимике.
+  Одежда цельная, без лоскутов; оборки дозированно.
+
+## Состав (подсчёт на момент записи)
+- Карт в src/assets/cards/: 210
+- Из них hero_*.jpg: 157
+- Врагов в src/assets/enemies/: 8
+
+## src/assets/cards/ — все файлы
+ash_to_ash.jpg
+ashen_shield.jpg
+bile_throne.jpg
+blind_fury.jpg
+bone_cart.jpg
+bone_strike.jpg
+bone_to_bone.jpg
+brown_note.jpg
+candle_crypt.jpg
+chained_grimoire.jpg
+closed_eyes.jpg
+crack_in_stone.jpg
+dead_hand.jpg
+dead_sun.jpg
+dead_table.jpg
+deep_prayer.jpg
+deep_reader.jpg
+doll_swordsman.jpg
+empty_bridge.jpg
+endless_library.jpg
+eye_vine.jpg
+flame_shrine.jpg
+flame_watch.jpg
+flooded_catacombs.jpg
+flutewood_bridge.jpg
+ghost_mirror.jpg
+goblin_reveal.jpg
+grave_prayer.jpg
+green_necromancer.jpg
+green_sun.jpg
+guidebook_map.jpg
+hemlet_pit.jpg
+hero_alchemist.jpg
+hero_amphora.jpg
+hero_andes.jpg
+hero_angel.jpg
+hero_antiquarian.jpg
+hero_archer.jpg
+hero_aztec.jpg
+hero_baker.jpg
+hero_barbarian.jpg
+hero_barmaid.jpg
+hero_bazaar.jpg
+hero_beekeeper.jpg
+hero_beequeen.jpg
+hero_byzant.jpg
+hero_captain.jpg
+hero_cartographer.jpg
+hero_celt.jpg
+hero_censer.jpg
+hero_chandler.jpg
+hero_chef.jpg
+hero_climber.jpg
+hero_clockmaker.jpg
+hero_comber.jpg
+hero_cooper.jpg
+hero_courtesan.jpg
+hero_crane.jpg
+hero_crowqueen.jpg
+hero_dancer.jpg
+hero_dealer.jpg
+hero_dice.jpg
+hero_diver.jpg
+hero_dizzy.jpg
+hero_doll.jpg
+hero_double.jpg
+hero_drummer.jpg
+hero_dubious.jpg
+hero_duchess.jpg
+hero_duelist.jpg
+hero_egypt.jpg
+hero_fanlady.jpg
+hero_fence.jpg
+hero_ferryman.jpg
+hero_fisherwoman.jpg
+hero_flamen.jpg
+hero_flamenco.jpg
+hero_fletcher.jpg
+hero_fortune.jpg
+hero_gargoyle.jpg
+hero_ghostcaptain.jpg
+hero_ghostmother.jpg
+hero_goblin.jpg
+hero_gorgon.jpg
+hero_gravedigger.jpg
+hero_greece.jpg
+hero_guardian.jpg
+hero_harpy.jpg
+hero_headsman.jpg
+hero_healer.jpg
+hero_hemlet.jpg
+hero_hiccup.jpg
+hero_highness.jpg
+hero_hornblower.jpg
+hero_housekeeper.jpg
+hero_hunchback.jpg
+hero_huntress.jpg
+hero_jester.jpg
+hero_keykeeper.jpg
+hero_kimonosmug.jpg
+hero_king.jpg
+hero_kneeling.jpg
+hero_labrys.jpg
+hero_lamia.jpg
+hero_lampkeeper.jpg
+hero_lamplighter.jpg
+hero_laugh.jpg
+hero_leanin.jpg
+hero_levitator.jpg
+hero_lifter.jpg
+hero_lilyqueen.jpg
+hero_lookout.jpg
+hero_marble.jpg
+hero_marigold.jpg
+hero_mason.jpg
+hero_matriarch.jpg
+hero_mender.jpg
+hero_merchant.jpg
+hero_mermaid.jpg
+hero_mirth.jpg
+hero_moon.jpg
+hero_moonpriest.jpg
+hero_mothmadonna.jpg
+hero_necromancer.jpg
+hero_nightqueen.jpg
+hero_nord.jpg
+hero_odalisque.jpg
+hero_overlook.jpg
+hero_overseer.jpg
+hero_paladin.jpg
+hero_pauper.jpg
+hero_pearl.jpg
+hero_pearlqueen.jpg
+hero_pensive.jpg
+hero_pilot.jpg
+hero_piper.jpg
+hero_pirate.jpg
+hero_plague.jpg
+hero_poet.jpg
+hero_pout.jpg
+hero_proud.jpg
+hero_reader.jpg
+hero_reaper.jpg
+hero_regent.jpg
+hero_reliquary.jpg
+hero_renaiss.jpg
+hero_rome.jpg
+hero_rose.jpg
+hero_rower.jpg
+hero_sage.jpg
+hero_savanna.jpg
+hero_scared.jpg
+hero_scholar.jpg
+hero_scribe.jpg
+hero_sealkeeper.jpg
+hero_seductress.jpg
+hero_sheba.jpg
+hero_shrine.jpg
+hero_siren.jpg
+hero_sistrum.jpg
+hero_snakegoddess.jpg
+hero_sneeze.jpg
+hero_sorceress.jpg
+hero_sovereign.jpg
+hero_spark.jpg
+hero_sphinx.jpg
+hero_stench.jpg
+hero_steppe.jpg
+hero_sultana.jpg
+hero_tea.jpg
+hero_tease.jpg
+hero_thrower.jpg
+hero_tinker.jpg
+hero_torchbearer.jpg
+hero_vampbride.jpg
+hero_vampire.jpg
+hero_vault.jpg
+hero_veilkeeper.jpg
+hero_victoria.jpg
+hero_violin.jpg
+hero_warden.jpg
+hero_warwidow.jpg
+hero_whisper.jpg
+hero_wink.jpg
+hero_witch.jpg
+hero_witchqueen.jpg
+hero_wormview.jpg
+hero_yawn.jpg
+hero_yoke.jpg
+immortal_blade.jpg
+knight_serpent.jpg
+lantern_oath.jpg
+mine_cage.jpg
+moth_statue.jpg
+necropolis_bell.jpg
+ouroboros.jpg
+pauper_crown.jpg
+pilgrim_mace.jpg
+reader_devour.jpg
+rusted_blade.jpg
+salt_figure.jpg
+spit_resin.jpg
+stone_scholars.jpg
+swamp_sickle.jpg
+swamp_sleep.jpg
+the_choir.jpg
+thief_dagger.jpg
+well_face.jpg
+witch_tongue.jpg
+worm_crown.jpg
+
+## src/assets/enemies/
+dubious.jpg
+ghostmother.jpg
+goblin.jpg
+hemlet.jpg
+king.jpg
+paladin.jpg
+stench.jpg
+witch.jpg
+
+## Прочее в src/assets/
+src/assets/card_back.jpg
+src/assets/chamber.jpg
+
+## История арт-партий (git log по src/assets)
+b5669f6 art: recovered eras/everyday batch (10 plates verified)
+0c8a935 art: eras batch + half-body plates (10 plates verified)
+6bd290c art: everyday-life batch + vampires and elves (10 plates verified)
+96678ca art: action-pose batch — dives, climbs, lifts, throws (9 plates verified)
+2053ff1 art: Minoan + Solomon-era batch (10 plates, all verified)
+fad4f1a art: favorites-inspired batch (10 plates, all verified by eye)
+1ed1049 art: fix lookout/cooper/mason defects + 6 craft heroines
+babd9ee art: fix cartographer/ghostcaptain/dealer defects + 6 craft heroines
+bc47ab8 art: intact-clothing batch (10 plates), remove hero_stare
+4ab553c art: fix scared/wink defects + comedic expression series
+b1fd82b art: expressive faces & camera angles from modern refs, medievalized
+1edd2b2 art: diverse heroines — ethnic faces, fuller hourglass forms
+c5e8aa0 art: seated heroines batch — fence, moon, pirate, angel (10 plates)
+54b0b61 art: lush heroines in varied poses (9 plates on black)
+c31d7c8 art: varied faces & poses series (8 plates on black)
+9015825 art: curvaceous heroine series on black (9 plates)
+ea69a24 art: black-background hero series (foil-ready figures)
+2d176f9 art: dedupe goblin helmets & doll, wave-2 heroes
+cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
+8b61194 art: back to plain JPEG at full resolution, untouched
+29a2a09 art: restore full resolution everywhere (undo 720px downscale)
+931f206 art: 10 new deck plates + convert all artwork to WebP (32MB -> 15MB)
+0462442 art: regenerate Closed Eyes (no hands in frame) + 9 new deck plates
+3c3f345 art: 10 new card plates for the extended deck + hole-proof enemy masks
+26f51c4 art: final five rare card plates — 24/24 unique + README theme section
