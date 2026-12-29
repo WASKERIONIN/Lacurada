@@ -11,16 +11,20 @@
   Остальные ранее использованные темы можно продолжать.
 - Пол-фигуры (по пояс) допустимы наравне с ростовыми пластинами
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию/реквизит перегенерировать
+- Руки на оружие: НЕ вешать руку на древко/рукоять — оружие стоит само, руки пустые
+  (урок hero_valkyrie/hero_onna v1). Безопасно: ладонь плашмя, поддержка снизу,
+  рука на бедре, свободные руки в воздухе.
 - Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
   hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
   Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
   мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз,
   низких «снизу» поменьше. Лица разнообразны по национальностям и мимике.
-  Одежда цельная, без лоскутов; оборки дозированно.
+  Одежда цельная, без лоскутов; оборки дозированно. Позы: живые и динамичные
+  (реклины, шаг, жест, танец, экстаз), не статичные стойки.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 220
-- Из них hero_*.jpg: 167
+- Карт в src/assets/cards/: 228
+- Из них hero_*.jpg: 175
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -59,6 +63,7 @@ hemlet_pit.jpg
 hero_alchemist.jpg
 hero_amazigh.jpg
 hero_amphora.jpg
+hero_anahita.jpg
 hero_andes.jpg
 hero_angel.jpg
 hero_antiquarian.jpg
@@ -73,6 +78,7 @@ hero_beequeen.jpg
 hero_byzant.jpg
 hero_captain.jpg
 hero_cartographer.jpg
+hero_cassandra.jpg
 hero_celt.jpg
 hero_censer.jpg
 hero_chandler.jpg
@@ -124,6 +130,7 @@ hero_housekeeper.jpg
 hero_hunchback.jpg
 hero_huntress.jpg
 hero_jester.jpg
+hero_kahina.jpg
 hero_keykeeper.jpg
 hero_kimonosmug.jpg
 hero_king.jpg
@@ -162,6 +169,7 @@ hero_paladin.jpg
 hero_pauper.jpg
 hero_pearl.jpg
 hero_pearlqueen.jpg
+hero_penelope.jpg
 hero_pensive.jpg
 hero_persian.jpg
 hero_pilot.jpg
@@ -172,6 +180,7 @@ hero_poet.jpg
 hero_pout.jpg
 hero_priestess.jpg
 hero_proud.jpg
+hero_pulcheria.jpg
 hero_reader.jpg
 hero_reaper.jpg
 hero_regent.jpg
@@ -189,6 +198,7 @@ hero_scribe.jpg
 hero_sealkeeper.jpg
 hero_seasinger.jpg
 hero_seductress.jpg
+hero_shahbanu.jpg
 hero_sheba.jpg
 hero_shrine.jpg
 hero_siren.jpg
@@ -205,6 +215,7 @@ hero_sultana.jpg
 hero_tea.jpg
 hero_tease.jpg
 hero_thrower.jpg
+hero_tin_hinan.jpg
 hero_tinker.jpg
 hero_torchbearer.jpg
 hero_valkyrie.jpg
@@ -223,6 +234,7 @@ hero_witchqueen.jpg
 hero_wormview.jpg
 hero_yawn.jpg
 hero_yoke.jpg
+hero_zoe.jpg
 immortal_blade.jpg
 knight_serpent.jpg
 lantern_oath.jpg
@@ -260,6 +272,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+d3167a7 art: world cultures batch (10 plates verified)
 b5669f6 art: recovered eras/everyday batch (10 plates verified)
 0c8a935 art: eras batch + half-body plates (10 plates verified)
 6bd290c art: everyday-life batch + vampires and elves (10 plates verified)
@@ -284,4 +297,3 @@ cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
 931f206 art: 10 new deck plates + convert all artwork to WebP (32MB -> 15MB)
 0462442 art: regenerate Closed Eyes (no hands in frame) + 9 new deck plates
 3c3f345 art: 10 new card plates for the extended deck + hole-proof enemy masks
-26f51c4 art: final five rare card plates — 24/24 unique + README theme section
