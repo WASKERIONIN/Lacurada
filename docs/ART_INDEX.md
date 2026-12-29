@@ -7,27 +7,29 @@
 - Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
   (легендарки, одна на колоду)
-- Тема «ВИКТОРИАНСКАЯ» закрыта пользователем («её довольно много уже»): больше не делать.
-  Остальные ранее использованные темы можно продолжать.
-- Пол-фигуры (по пояс) допустимы наравне с ростовыми пластинами
+- Тема «ВИКТОРИАНСКАЯ» закрыта пользователем: больше не делать. Остальные темы можно.
+- Пол-фигуры (по пояс) и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию/реквизит перегенерировать
 - Оружие в руках: настоящий хват у бедра/талии (древко вертикально, тычок на земле) — ОК.
-  Оружие просто стоит само без опоры («висит») — НЕТ (урок valkyrie/onna v2).
-  Не вешать руку на верх древка. Безопасно: ладонь плашмя, поддержка снизу,
-  рука на бедре, свободные руки, сжатые кулаки (прячут пальцы).
+  Оружие просто стоит само без опоры («висит») — НЕТ. Не вешать руку на верх древка.
+  Безопасно: ладонь плашмя, поддержка снизу, рука на бедре, свободные руки, сжатые кулаки.
 - Реклайн-сцены: генератор норовит уйти в ландшафт — проверять identify,
-  ступни прятать под тканью (урок hero_shahbanu v1: ландшафт + 4 пальца на ноге).
+  ступни прятать под тканью.
+- НАПРАВЛЕНИЕ (текущее, по фидбеку пользователя): ткань сползшая сильнее, как у
+  hero_cassandra (плечо + низкое декольте), НО лица спокойные/довольные/игривые —
+  БЕЗ страдальческих и экстатических гримас. Кадр ближе: по бёдра / в полтела.
+  Лучшие образцы: hero_martina, hero_verina, hero_eudokia, hero_tahmina,
+  hero_helen, hero_antigone, hero_cleopatra, hero_sanhaja, hero_ariadne, hero_dihya v2.
 - Норд-звезда стиля: hero_keykeeper, hero_matriarch, hero_odalisque, hero_pearlqueen,
   hero_proud, hero_warwidow; любимая пользователя — hero_fortune.
   Акцент форм: гипертрофированный вытянутый бюст, полная грудь/бёдра, выраженная талия,
   мягкая плоть (без «гор мышц»). Ракурсы в основном бок/три-четверть/уровень глаз.
-  Лица разнообразны по национальностям и мимике. Одежда цельная, без лоскутов.
-  Позы живые и динамичные (реклины, шаг, жест, танец, экстаз).
-  Византия: пользователю зашёл «сползший» момент ткани с плеча (pulcheria) — делать ещё.
+  Лица разнообразны по национальностям. Одежда цельная, без лоскутов.
+  Позы живые (реклины, шаг, жест, танец), воинственность — дозированно.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 233
-- Из них hero_*.jpg: 180
+- Карт в src/assets/cards/: 242
+- Из них hero_*.jpg: 189
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -69,8 +71,10 @@ hero_amphora.jpg
 hero_anahita.jpg
 hero_andes.jpg
 hero_angel.jpg
+hero_antigone.jpg
 hero_antiquarian.jpg
 hero_archer.jpg
+hero_ariadne.jpg
 hero_aztec.jpg
 hero_baker.jpg
 hero_barbarian.jpg
@@ -86,6 +90,7 @@ hero_celt.jpg
 hero_censer.jpg
 hero_chandler.jpg
 hero_chef.jpg
+hero_cleopatra.jpg
 hero_climber.jpg
 hero_clockmaker.jpg
 hero_comber.jpg
@@ -107,6 +112,7 @@ hero_dubious.jpg
 hero_duchess.jpg
 hero_duelist.jpg
 hero_egypt.jpg
+hero_eudokia.jpg
 hero_fanlady.jpg
 hero_fence.jpg
 hero_ferryman.jpg
@@ -126,6 +132,7 @@ hero_guardian.jpg
 hero_harpy.jpg
 hero_headsman.jpg
 hero_healer.jpg
+hero_helen.jpg
 hero_hemlet.jpg
 hero_hiccup.jpg
 hero_highness.jpg
@@ -152,6 +159,7 @@ hero_lilyqueen.jpg
 hero_lookout.jpg
 hero_marble.jpg
 hero_marigold.jpg
+hero_martina.jpg
 hero_mason.jpg
 hero_matriarch.jpg
 hero_mender.jpg
@@ -197,6 +205,7 @@ hero_rose.jpg
 hero_rower.jpg
 hero_rusalka.jpg
 hero_sage.jpg
+hero_sanhaja.jpg
 hero_savanna.jpg
 hero_scared.jpg
 hero_scholar.jpg
@@ -219,6 +228,7 @@ hero_sphinx.jpg
 hero_stench.jpg
 hero_steppe.jpg
 hero_sultana.jpg
+hero_tahmina.jpg
 hero_tea.jpg
 hero_tease.jpg
 hero_thrower.jpg
@@ -231,6 +241,7 @@ hero_vampbride.jpg
 hero_vampire.jpg
 hero_vault.jpg
 hero_veilkeeper.jpg
+hero_verina.jpg
 hero_victoria.jpg
 hero_violin.jpg
 hero_warden.jpg
@@ -280,6 +291,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+9a8c138 art: third fix valkyrie/onna (real grip) + shahbanu portrait + cassandra fists + Byzantium/Berbers
 926076c art: fix valkyrie/onna hands + Persia/Berber/Byzantium/Greece juicy poses
 d3167a7 art: world cultures batch (10 plates verified)
 b5669f6 art: recovered eras/everyday batch (10 plates verified)
@@ -304,4 +316,3 @@ cc7c67b art: legendary hero series — 10 hero plates (MTG-style)
 8b61194 art: back to plain JPEG at full resolution, untouched
 29a2a09 art: restore full resolution everywhere (undo 720px downscale)
 931f206 art: 10 new deck plates + convert all artwork to WebP (32MB -> 15MB)
-0462442 art: regenerate Closed Eyes (no hands in frame) + 9 new deck plates
