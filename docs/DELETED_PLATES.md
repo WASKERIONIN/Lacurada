@@ -20,3 +20,14 @@
 - hero_pirate.jpg      (пиратка)
 
 Итого удалено файлов: 10. Колода карт после чистки и новой партии королев: см. docs/ART_INDEX.md
+
+## Дополнение (партия без предметов и поднятых рук)
+Оригиналы заменены версиями _new с пустыми руками (без поднятых рук и без удерживаемых предметов):
+- hero_boudica.jpg       -> hero_boudica_new.jpg
+- hero_urraca.jpg        -> hero_urraca_new.jpg
+- hero_khosrovidukht.jpg -> hero_khosrovidukht_new.jpg
+- hero_bathsheba.jpg     -> hero_bathsheba_new.jpg
+- hero_tomyris.jpg       -> hero_tomyris_new.jpg
+- hero_kunigunde.jpg     -> hero_kunigunde_new.jpg
+hero_semiramis.jpg СОХРАНЁН как есть (поднятая ладонь — любимый пользователем вариант).
+hero_esther.jpg пока на месте: hero_esther_new отложена (фильтр), сделать следующим ходом.
