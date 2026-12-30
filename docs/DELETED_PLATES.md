@@ -49,3 +49,12 @@ hero_courtesan, hero_crowqueen, hero_dealer, hero_highness, hero_lookout (+ hero
 - hero_esther.jpg      -> hero_esther_new.jpg (была отложена по фильтру, сделана)
 Осталось обновить (следующий ход, самый мягкий шаблон): hero_cartographer,
 hero_courtesan, hero_highness.
+
+## Дополнение (завершение партии обновлений + перегенерации v2)
+- hero_cartographer.jpg -> hero_cartographer_new.jpg
+- hero_courtesan.jpg    -> hero_courtesan_new.jpg
+- hero_highness.jpg     -> hero_highness_new.jpg
+Перегенерации _new ПОВТОРНО (низко посаженные формы вместо шаров, v1 восстанавливается из git):
+- hero_angel_new.jpg, hero_captain_new.jpg, hero_crowqueen_new.jpg, hero_duchess_new.jpg
+Партия из 11 замен (alchemist, angel, antiquarian, captain, cartographer, courtesan,
+crowqueen, dealer, duchess, highness, lookout) ЗАВЕРШЕНА полностью.

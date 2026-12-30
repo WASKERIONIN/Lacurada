@@ -12,19 +12,17 @@
 - ОБЛАСТЬ: королевы — самые эстетичные по мнению пользователя, делать ещё.
 - ОБНОВЛЕНИЯ пластин: новые версии кладутся с суффиксом _new; после принятия
   ОРИГИНАЛ УДАЛЯЕТСЯ, запись — в docs/DELETED_PLATES.md. Непринятые _new-кандидаты не плодить.
-- РУКИ (важно, фидбек пользователя): БЕЗ ПРЕДМЕТОВ в руках и БЕЗ поднятых рук —
-  перебор. Руки пустые: на бедре, плашмя на мебели/своём теле, свободно висят,
-  у виска/в волосах, на сердце, плашмя на подлокотниках/столе/странице/ступени.
-  Единственное исключение — hero_semiramis (поднятая ладонь, одобрена пользователем).
-  Старые пластины с предметами в руках не массово переделывать без запроса.
-  Книга у antiquarian — исключение по прямому запросу (композиция «читает на лестнице»).
-- ЛИЦА: рандомизация по максимуму (форма лица, нос, брови, губы, причёска, родинки,
-  шрамы, мимика), НО БЕЗ ВЕСНУШЕК — гладкая чистая кожа (требование пользователя).
+- РУКИ: БЕЗ ПРЕДМЕТОВ в руках и БЕЗ поднятых рук. Руки пустые и РАЗНЫЕ у каждой:
+  на бедре, плашмя на мебели/карте/странице/ступени/рее, подлокотники трона,
+  на сердце, на талии, свободно висят. Исключение — hero_semiramis (одобрена).
+  Книга у antiquarian — исключение по прямому запросу («читает на лестнице»).
+- ЛИЦА: рандомизация по максимуму, НО БЕЗ ВЕСНУШЕК — гладкая чистая кожа.
   Возраст: не старушенции; планка до ~40 допустима, главное — сочные.
-- БЮСТЫ: гига, но НЕ шары — вытянутые формы: длинная капля, тяжёлый обвисший овал и т.п.
-  Желательна ЛЁГКАЯ асимметрия формулировкой «forms at slightly different angles/heights»
-  (проходит фильтр). Экстремумы («one resting lower under its own weight», «splayed»)
-  фильтр завернул дважды. Скрещённые под бюстом руки и диванная куртизанка тоже завернуты.
+- БЮСТЫ (формулировки пользователя, проверены): «тяжёлая, низко посаженная форма» =
+  heavy low-set form; «полная, опущенная линия» = full lowered line; «мягкая/тяжёлая,
+  естественная гравитация формы» = soft heavy forms shaped by natural gravity.
+  Гига, НЕ шары. Лёгкая асимметрия «forms at slightly different angles/heights» — ОК.
+  Лучшие образцы висячести: hero_alchemist_new, hero_esther_new (меньше всего «одинаковые»).
 - Пол-фигуры (по пояс) и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию перегенерировать.
   Особо проверять большие пальцы и отсутствие веснушек.
@@ -37,13 +35,14 @@
 - ИНДИВИДУАЛЬНОСТЬ ЛИЦ: у каждой героини свои черты (пышные губы, родинки — НЕ веснушки,
   ямочки, кольца в носу, шрамы, разный нос/брови/причёски), мимики разные:
   поднятая бровь, подмигивание, язычок у губы, прикушенная губа, исподлобья, смех, «о».
-- ФИЛЬТР (опыт): проходит шаблон «Gigantic tall elongated bust in a firm long-oval heavy
-  shape with gentle natural weight, emphatically not round spheres». НЕ проходит:
-  droop/sag/hanging-low лексика, young/возрастные числа, sultry/reclining/leans/lap,
-  экстремальная асимметрия. Лимит — 10 генераций за ход.
-- В РАБОТЕ (следующий ход, мягкий шаблон): hero_cartographer_new, hero_courtesan_new,
-  hero_highness_new. Готово из партии обновлений: angel_new, captain_new, duchess_new,
-  alchemist_new, antiquarian_new, crowqueen_new, dealer_new, lookout_new, esther_new.
+- ФИЛЬТР (опыт): проходит «heavy low-set form, full lowered line, shaped by natural gravity»
+  (6/7 с первого раза); запасной мягкий вариант: «heavy and softly low with a full lowered
+  line». НЕ проходит: droop/sag/hanging-low, young/возрастные числа, sultry/reclining/leans/lap,
+  экстремальная асимметрия, «courtesan» на диване. Лимит — 10 генераций за ход.
+- Партия обновлений по нововведениям ЗАВЕРШЕНА (11/11): alchemist_new, angel_new (v2),
+  antiquarian_new, captain_new (v2), cartographer_new, courtesan_new, crowqueen_new (v2),
+  dealer_new, duchess_new (v2), highness_new, lookout_new + esther_new.
+  Пользователь одобрил: alchemist/esther (висячие), dealer («тоже ничего»).
 - Норд-звезда стиля: hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
   hero_odalisque, hero_pearlqueen, hero_proud, hero_warwidow; любимая — hero_fortune.
   Акцент форм: мягкая плоть (без «гор мышц»). Ракурсы бок/три-четверть/уровень глаз.
@@ -110,7 +109,7 @@ hero_beequeen.jpg
 hero_boudica_new.jpg
 hero_byzant.jpg
 hero_captain_new.jpg
-hero_cartographer.jpg
+hero_cartographer_new.jpg
 hero_cassandra.jpg
 hero_celt.jpg
 hero_censer.jpg
@@ -121,7 +120,7 @@ hero_climber.jpg
 hero_clockmaker.jpg
 hero_comber.jpg
 hero_cooper.jpg
-hero_courtesan.jpg
+hero_courtesan_new.jpg
 hero_crane.jpg
 hero_crowqueen_new.jpg
 hero_dahomey.jpg
@@ -161,7 +160,7 @@ hero_healer.jpg
 hero_helen.jpg
 hero_hemlet.jpg
 hero_hiccup.jpg
-hero_highness.jpg
+hero_highness_new.jpg
 hero_hornblower.jpg
 hero_housekeeper.jpg
 hero_hunchback.jpg
@@ -326,6 +325,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+be199cc art: replace alchemist/antiquarian/crowqueen/dealer/lookout/esther _new
 a633b91 art: replace angel/captain/duchess with _new (no freckles, elongated busts)
 44b1a79 art: empty-hands fixes (_new) + Sigrid/Kandake/Wu Zetian queens
 101b382 art: queens batch with individual faces + cleanup deletions
@@ -350,4 +350,3 @@ c5e8aa0 art: seated heroines batch — fence, moon, pirate, angel (10 plates)
 54b0b61 art: lush heroines in varied poses (9 plates on black)
 c31d7c8 art: varied faces & poses series (8 plates on black)
 9015825 art: curvaceous heroine series on black (9 plates)
-ea69a24 art: black-background hero series (foil-ready figures)
