@@ -5,17 +5,23 @@
 
 - Ветка: arena/69ff8cb2-lacurada (PR #1), всё нижеописанное уже запушено туда
 - Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
-- Размер на момент записи: см. подсчёт внизу (~111 MB карт, ~0,42 MB/файл, максимум ~1 MB)
-- ФОН: чисто чёрный всегда. Пейзажи/звёздные неба НЕ допускаются.
-- ПАЛИТРА: ПОЛНЫЙ ТЁПЛЫЙ ЦВЕТ всегда («rich full-color warm palette... NOT monochrome»).
-  Ч/Б вампирши отвергнуты пользователем. Исключение одобрено: crowqueen.
-- КЛЫКИ (правило пользователя): клыки, торчащие ЧЕРЕЗ закрытые губы, — ЗАПРЕТ
-  (артефакты и неестественность). Либо закрытые губы без клыков («absolutely no fangs
-  visible»), либо открытый смех/хохот с клыками ВНУТРИ открытого рта.
-- ИМЕНА: КАЖДОМУ персонажу давать имя и титул в промпте.
-- ОДЕЖДА РАЗНАЯ: НЕ одни спущенные лямки у всех. Чередовать конструкции: шнурованный
-  корсет, тога-драпировка на одно плечо, асимметрия, открытая роба-state поверх сорочки,
-  халтер на шее, широкая лента-вырез ниже плеч, стальной лиф, кружевной вырез без лямок.
+- Размер: ~112 MB карт / ~269 JPG (~0,42 MB/файл, максимум ~1 MB), враги 2,9 MB.
+- ФОН: ПО БОЛЬШЕЙ ЧАСТИ ЧИСТЫЙ ЧЁРНЫЙ (правило пользователя). Фигура из чёрной пустоты.
+  Мебель только как ОПОРА (ступень, скамья, сундук-сиденье, балюстрада) внизу кадра.
+  ЗАПРЕЩЕНО: целые комнаты, повторяющийся реквизит-филлер (черепа, канделябры, кубки,
+  баннеры, гаргульи по бокам). Исключения по запросу пользователя: antiquarian (лестница),
+  alchemist (полки) — не плодить новые сцены.
+- ПАЛИТРА: ПОЛНЫЙ ТЁПЛЫЙ ЦВЕТ («rich full-color warm palette... NOT monochrome»).
+  Ч/Б вампирши отвергнуты. Исключение одобрено: crowqueen.
+- КЛЫКИ: через закрытые губы — ЗАПРЕТ (артефакты). Либо закрытые губы без клыков,
+  либо открытый смех/хохот с клыками внутри рта (seraphine v3 — образец).
+- ИМЕНА: КАЖДОМУ персонажу имя и титул в промпте.
+- ЛИЦА ИНДИВИДУАЛЬНЫЕ (правило пользователя): «типичное лицо» = дефект (princessvelora v2
+  отвергнута). Каждой героине — необычная черта: шрам через бровь, нос с крючком,
+  квадратная челюсть, белая прядь, родинка нестандартно, асимметрия и т.п.
+- ОДЕЖДА РАЗНАЯ: НЕ одни спущенные лямки. Чередовать: шнурованный корсет, тога-драпировка
+  на одно плечо, асимметрия, открытая роба поверх сорочки, халтер, широкая лента-вырез,
+  стальной лиф, кружевной вырез без лямок, драгоценный ворот.
 - НАПРАВЛЕНИЯ И ПОЗЫ: никаких одинаковых анфас и статичных поз; позы ИНТЕРЕСНЫЕ и разные.
 - РУКИ НА БЮСТЕ — перебор: ладонь на грудь — редко. Руки пустые, места разные.
   Исключение — hero_semiramis (одобрена). Книга у antiquarian — по прямому запросу.
@@ -27,29 +33,27 @@
 - ОТМЕНЕНО пользователем: hero_vintner, hero_atossa, hero_heiress, hero_baroness (план),
   hero_stairclimber — НЕ генерировать.
 - ОБНОВЛЕНИЯ: _new после принятия, оригинал удаляется, запись — docs/DELETED_PLATES.md.
-- ЛИЦА: рандомизация по максимуму, БЕЗ ВЕСНУШЕК. ВОЗРАСТ: сильно молодые НЕ нужны.
-  Всегда «mature woman in her late thirties»; юные лица — брак. Эталоны зрелости: Vesna v2, Odile v2.
+- ЛИЦА: БЕЗ ВЕСНУШЕК. ВОЗРАСТ: «mature woman in her late thirties»; юные лица — брак.
 - БЮСТЫ: гига, НЕ шары. Рабочий мягкий шаблон: «Gigantic heavy low-set bust with a full
   lowered line, soft heavy forms shaped by natural gravity...» + clause «smooth unbroken
-  natural silhouette without any creases or folds» (лечит складку). «mutation» и ((...)) — не работают.
+  natural silhouette without any creases or folds». «mutation» и ((...)) не работают.
 - Пол-фигуры и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file. Проверять пальцы, веснушки, складки, анатомию,
-  цвет (не ч/б), клыки (не через губы), возраст.
+  цвет, фон (больше чёрного!), клыки, возраст, индивидуальность лица.
 - Оружие в руках: по умолчанию без оружия.
-- ФИЛЬТР (опыт): отказы стохастичны (~50%). Duchess Onyx отклонена 3 раза (халтер+колени
-  сверху) — концепцию менять целиком (стоя, халтер, три-четверть). Лимит — 10 генераций за ход.
+- ФИЛЬТР (опыт): отказы стохастичны (~50%). Лимит — 10 генераций за ход.
   Референс-картинка — плохой приём, не использовать.
-- В РАБОТЕ: hero_duchessonyx (новая концепция стоя) — только если пользователь скажет.
-  Готово вампирской серии: countessvarina, mistressvesna v2, countessodile v2 (эталоны),
-  ladymorana v2, baronessilse v2, ladyseraphine v2, marquisederval v2, princessvelora v2.
+- Готово вампирской серии (все в цвете, имена): countessvarina, mistressvesna v2,
+  countessodile v2 (эталоны), ladymorana v3, baronessilse v3, ladyseraphine v3,
+  marquisederval v3, princessvelora v3 (индивидуальное лицо), duchessonyx (стоя, халтер).
   Исправлены ранее: makeda v2 (НОРД-ЗВЕЗДА, «шикарно»), divanqueen v2, balcony, khatun,
-  cofferkeeper, astrologer. Партия обновлений 11/11 — DELETED_PLATES.md.
+  cofferkeeper, astrologer. Партия обновлений 11/11 — DELETED_PLATES.md. Очереди нет.
 - Норд-звезда стиля: hero_makeda, hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
   hero_odalisque, hero_pearlqueen, hero_proud, hero_warwidow; любимая — hero_fortune.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 268 (112 MB)
-- Из них hero_*.jpg: 215
+- Карт в src/assets/cards/: 269 (112 MB)
+- Из них hero_*.jpg: 216
 - Врагов в src/assets/enemies/: 8 (3 MB)
 
 ## src/assets/cards/ — все файлы
@@ -139,6 +143,7 @@ hero_double.jpg
 hero_drummer.jpg
 hero_dubious.jpg
 hero_duchess_new.jpg
+hero_duchessonyx.jpg
 hero_duelist.jpg
 hero_egypt.jpg
 hero_esther_new.jpg
@@ -337,6 +342,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+1119ada art: redo five vampiresses (Morana/Ilse/Seraphine/Derval/Velora v2)
 efa3b72 art: vampiresses in warm color + names (Vesna/Odile v2, Ilse, Seraphine, Derval, Velora)
 bcfbfd6 art: fix makeda+divanqueen, add named vampiresses Varina/Vesna/Odile
 8caa24c art: khatun/makeda/cofferkeeper/divanqueen/astrologer (pose variety batch)
@@ -361,4 +367,3 @@ fad4f1a art: favorites-inspired batch (10 plates, all verified by eye)
 babd9ee art: fix cartographer/ghostcaptain/dealer defects + 6 craft heroines
 bc47ab8 art: intact-clothing batch (10 plates), remove hero_stare
 4ab553c art: fix scared/wink defects + comedic expression series
-b1fd82b art: expressive faces & camera angles from modern refs, medievalized
