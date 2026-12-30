@@ -5,19 +5,19 @@
 
 - Ветка: arena/69ff8cb2-lacurada (PR #1), всё нижеописанное уже запушено туда
 - Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
+- Размер на момент записи: см. подсчёт внизу (~111 MB карт, ~0,42 MB/файл, максимум ~1 MB)
 - ФОН: чисто чёрный всегда. Пейзажи/звёздные неба НЕ допускаются.
-- ПАЛИТРА: ПОЛНЫЙ ТЁПЛЫЙ ЦВЕТ всегда. В промпте писать «rich full-color warm palette...
-  absolutely NOT monochrome and NOT grayscale». Ч/Б вампирши (vesna/odile v1) ОТВЕРГНУТЫ
-  пользователем («слишком явно чёрно-белая палитра»). Исключение одобрено: crowqueen (монохром у трона).
-- ИМЕНА: КАЖДОМУ персонажу давать имя и титул в промпте (Countess Varina, Queen Makeda...).
-- ОДЕЖДА РАЗНАЯ: НЕ одни спущенные лямки у всех. Чередовать конструкции: шнурованный корсет,
-  тога-драпировка на одно плечо, асимметрия на одно плечо, открытая роба поверх сорочки,
+- ПАЛИТРА: ПОЛНЫЙ ТЁПЛЫЙ ЦВЕТ всегда («rich full-color warm palette... NOT monochrome»).
+  Ч/Б вампирши отвергнуты пользователем. Исключение одобрено: crowqueen.
+- КЛЫКИ (правило пользователя): клыки, торчащие ЧЕРЕЗ закрытые губы, — ЗАПРЕТ
+  (артефакты и неестественность). Либо закрытые губы без клыков («absolutely no fangs
+  visible»), либо открытый смех/хохот с клыками ВНУТРИ открытого рта.
+- ИМЕНА: КАЖДОМУ персонажу давать имя и титул в промпте.
+- ОДЕЖДА РАЗНАЯ: НЕ одни спущенные лямки у всех. Чередовать конструкции: шнурованный
+  корсет, тога-драпировка на одно плечо, асимметрия, открытая роба-state поверх сорочки,
   халтер на шее, широкая лента-вырез ниже плеч, стальной лиф, кружевной вырез без лямок.
-- НАПРАВЛЕНИЯ И ПОЗЫ: никаких одинаковых анфас и статичных поз. Варьировать: анфас /
-  три-четверть / строгий профиль / через плечо / спина / сверху / снизу (редко) / сидя на полу /
-  на ступенях / поперёк стула / нога на блоке и т.д. Позы должны быть ИНТЕРЕСНЫМИ.
-- РУКИ НА БЮСТЕ — перебор: ладонь на грудь — редко. Руки пустые, места разные:
-  колени, пол, подушки, парапет, балюстрада, ступени, стул, за спину, бедро, висят.
+- НАПРАВЛЕНИЯ И ПОЗЫ: никаких одинаковых анфас и статичных поз; позы ИНТЕРЕСНЫЕ и разные.
+- РУКИ НА БЮСТЕ — перебор: ладонь на грудь — редко. Руки пустые, места разные.
   Исключение — hero_semiramis (одобрена). Книга у antiquarian — по прямому запросу.
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
 - Тема «ВИКТОРИАНСКАЯ» закрыта. Также ЗАКРЫТЫ: русалки/сирены, балерина, пиратки.
@@ -28,35 +28,29 @@
   hero_stairclimber — НЕ генерировать.
 - ОБНОВЛЕНИЯ: _new после принятия, оригинал удаляется, запись — docs/DELETED_PLATES.md.
 - ЛИЦА: рандомизация по максимуму, БЕЗ ВЕСНУШЕК. ВОЗРАСТ: сильно молодые НЕ нужны.
-  Всегда «mature woman in her late thirties» в промпте; юные лица — брак.
-- БЮСТЫ: гига, НЕ шары. Цель — максимально низкая линия. Рабочий мягкий шаблон:
-  «Gigantic heavy low-set bust with a full lowered line, soft heavy forms shaped by
-  natural gravity...» и fallback «heavy and softly low with a full lowered line».
-  Clause «smooth unbroken natural silhouette, completely flawless skin without any
-  creases or folds» — обязательна там, где форма видна сбоку (лечит складку makeda).
-  Слово «mutation» и скобки ((...)) НЕ работают. Низость несут КОМПОЗИЦИИ.
+  Всегда «mature woman in her late thirties»; юные лица — брак. Эталоны зрелости: Vesna v2, Odile v2.
+- БЮСТЫ: гига, НЕ шары. Рабочий мягкий шаблон: «Gigantic heavy low-set bust with a full
+  lowered line, soft heavy forms shaped by natural gravity...» + clause «smooth unbroken
+  natural silhouette without any creases or folds» (лечит складку). «mutation» и ((...)) — не работают.
 - Пол-фигуры и обрезанные по бёдра допустимы наравне с ростовыми
-- Каждая НОВАЯ пластина: смотреть read_file. Проверять пальцы/большие пальцы, веснушки,
-  складки на бюсте, анатомию торса, ЧТО ОНА В ЦВЕТЕ, а не ч/б.
+- Каждая НОВАЯ пластина: смотреть read_file. Проверять пальцы, веснушки, складки, анатомию,
+  цвет (не ч/б), клыки (не через губы), возраст.
 - Оружие в руках: по умолчанию без оружия.
-- ТЕКУЩАЯ ЭСТЕТИКА: супер-гига бюст, ткань сползшая/низкий вырез (фасон разный),
-  лица спокойные/довольные/игривые. Кадр ближе: по бёдра / в полтела.
-- ФИЛЬТР (опыт): отказы стохастичны (~50% даже на safe-шаблонах). Лимит — 10 генераций за ход.
-  Референс-картинка в генераторе — плохой приём (стиль уплощается), не использовать.
-- В РАБОТЕ (следующий ход, если пользователь скажет): hero_ladymorana ПЕРЕСЪЁМКА
-  (складка на форме; clause про гладкий силуэт), hero_duchessonyx повтор (2 отказа).
-  Готово вампирской серии: countessvarina (одобрена), mistressvesna v2, countessodile v2,
-  baronessilse, ladyseraphine, marquisederval, princessvelora. Исправлены: makeda v2
-  (НОРД-ЗВЕЗДА, «шикарно» — пользователь), divanqueen v2. Ранее: balcony, khatun,
+- ФИЛЬТР (опыт): отказы стохастичны (~50%). Duchess Onyx отклонена 3 раза (халтер+колени
+  сверху) — концепцию менять целиком (стоя, халтер, три-четверть). Лимит — 10 генераций за ход.
+  Референс-картинка — плохой приём, не использовать.
+- В РАБОТЕ: hero_duchessonyx (новая концепция стоя) — только если пользователь скажет.
+  Готово вампирской серии: countessvarina, mistressvesna v2, countessodile v2 (эталоны),
+  ladymorana v2, baronessilse v2, ladyseraphine v2, marquisederval v2, princessvelora v2.
+  Исправлены ранее: makeda v2 (НОРД-ЗВЕЗДА, «шикарно»), divanqueen v2, balcony, khatun,
   cofferkeeper, astrologer. Партия обновлений 11/11 — DELETED_PLATES.md.
 - Норд-звезда стиля: hero_makeda, hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
   hero_odalisque, hero_pearlqueen, hero_proud, hero_warwidow; любимая — hero_fortune.
-  Акцент форм: мягкая плоть (без «гор мышц»). Одежда цельная, без лоскутов.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 267
-- Из них hero_*.jpg: 214
-- Врагов в src/assets/enemies/: 8
+- Карт в src/assets/cards/: 268 (112 MB)
+- Из них hero_*.jpg: 215
+- Врагов в src/assets/enemies/: 8 (3 MB)
 
 ## src/assets/cards/ — все файлы
 ash_to_ash.jpg
@@ -188,6 +182,7 @@ hero_king.jpg
 hero_kneeling_new.jpg
 hero_kunigunde_new.jpg
 hero_labrys.jpg
+hero_ladymorana.jpg
 hero_ladyseraphine.jpg
 hero_lamia.jpg
 hero_lampkeeper_new.jpg
@@ -342,6 +337,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+efa3b72 art: vampiresses in warm color + names (Vesna/Odile v2, Ilse, Seraphine, Derval, Velora)
 bcfbfd6 art: fix makeda+divanqueen, add named vampiresses Varina/Vesna/Odile
 8caa24c art: khatun/makeda/cofferkeeper/divanqueen/astrologer (pose variety batch)
 fd36e88 art: hero_balcony (forearms on balustrade, lowest supported line) + pose-variety rules
@@ -366,4 +362,3 @@ babd9ee art: fix cartographer/ghostcaptain/dealer defects + 6 craft heroines
 bc47ab8 art: intact-clothing batch (10 plates), remove hero_stare
 4ab553c art: fix scared/wink defects + comedic expression series
 b1fd82b art: expressive faces & camera angles from modern refs, medievalized
-1edd2b2 art: diverse heroines — ethnic faces, fuller hourglass forms
