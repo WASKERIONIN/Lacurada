@@ -37,6 +37,13 @@
 - БЮСТЫ: гига, НЕ шары. Рабочий мягкий шаблон: «Gigantic heavy low-set bust with a full
   lowered line, soft heavy forms shaped by natural gravity...» + clause «smooth unbroken
   natural silhouette without any creases or folds». «mutation» и ((...)) не работают.
+- УКРАШЕНИЯ: НЕ вешать много странных ВЫТЯНУТЫХ украшений — никаких длинных цепочек,
+  висячих подвесок, кистей/бахромы и длинных отделок по юбке; чистые линии одежды,
+  только маленькие серьги. (ladymorana одобрена пользователем; правило — на новые.)
+- ГРАВИТАЦИЯ ЧЕРЕЗ БЕРЕМЕННОСТЬ: новый приём — полный срок, большой высокий живот под
+  тканью как естественная дуга-опора; тяжёлый бюст лежит на дуге живота, силуэт гладкий.
+  Рука сбоку живота без нажима (складка-звезда под рукой = дефект). Образцы:
+  marquisederval pregnant, princessvelora pregnant.
 - Пол-фигуры и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file. Проверять пальцы, веснушки, складки, анатомию,
   цвет, фон (больше чёрного!), клыки, возраст, индивидуальность лица.
@@ -44,8 +51,11 @@
 - ФИЛЬТР (опыт): отказы стохастичны (~50%). Лимит — 10 генераций за ход.
   Референс-картинка — плохой приём, не использовать.
 - Готово вампирской серии (все в цвете, имена): countessvarina, mistressvesna v2,
-  countessodile v2 (эталоны), ladymorana v3, baronessilse v3, ladyseraphine v3,
-  marquisederval v3, princessvelora v3 (индивидуальное лицо), duchessonyx (стоя, халтер).
+  countessodile v2 (эталоны), ladymorana v3 (ОДОБРЕНА пользователем: «очень красивой и
+  элегантной»), baronessilse v3, ladyseraphine v3, marquisederval pregnant,
+  princessvelora pregnant (индивидуальные лица), duchessonyx (стоя, халтер).
+  Предыдущие marquisederval/princessvelora на чёрном фоне ИСКЛЮЧЕНЫ пользователем
+  как слишком банальные/переукрашенные и заменены беременными версиями.
   Исправлены ранее: makeda v2 (НОРД-ЗВЕЗДА, «шикарно»), divanqueen v2, balcony, khatun,
   cofferkeeper, astrologer. Партия обновлений 11/11 — DELETED_PLATES.md. Очереди нет.
 - Норд-звезда стиля: hero_makeda, hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
