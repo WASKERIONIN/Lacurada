@@ -5,45 +5,49 @@
 
 - Ветка: arena/69ff8cb2-lacurada (PR #1), всё нижеописанное уже запушено туда
 - Формат: JPG 1024x1536 (вертикаль), полное разрешение, БЕЗ перекодировки (решение пользователя)
-- НАПРАВЛЕНИЯ И ПОЗЫ (требование пользователя): никаких одинаковых анфас и поз.
-  Варьировать: анфас / три-четверть / строгий профиль / через плечо / спина к зрителю /
-  сверху / снизу (редко) / лицо в профиль при фронтальном теле и т.д.
-- РУКИ НА БЮСТЕ — перебор (жалоба пользователя): не класть ладонь на грудь всем подряд.
-  Руки пустые, места разные: колени, пол, бочка, парапет, балюстрада (предплечья),
-  ступени, за спину, подлокотники, бедро, свисают. Без предметов и поднятых рук.
+- ФОН: чисто чёрный всегда. Пейзажи/звёздные неба НЕ допускаются (astrologer v1 удалена за пейзаж).
+- НАПРАВЛЕНИЯ И ПОЗЫ: никаких одинаковых анфас и поз. Варьировать: анфас / три-четверть /
+  строгий профиль / через плечо / спина к зрителю / сверху / снизу (редко) и пр.
+- РУКИ НА БЮСТЕ — перебор: не класть ладонь на грудь всем подряд. Руки пустые, места разные:
+  колени, пол, бочка, парапет, балюстрада, ступени, за спину, подлокотники, бедро, висят.
   Исключение — hero_semiramis (одобрена). Книга у antiquarian — по прямому запросу.
 - Герои (hero_*.jpg) пока НЕ подключены в колоду: подключать только по команде «подключай»
 - Тема «ВИКТОРИАНСКАЯ» закрыта. Также ЗАКРЫТЫ: русалки/сирены, балерина, пиратки.
-- ОБЛАСТЬ: королевы — самые эстетичные, делать ещё. Нужны ИНТЕРЕСНЫЕ персонажи.
+- ОБЛАСТЬ: королевы — самые эстетичные. Нужны ИНТЕРЕСНЫЕ персонажи и ЧИНЫ:
+  вампирши, баронессы, принцессы и пр. Надменные, игривые, провокационные.
 - hero_courtesan_new — ЗАБЫТЬ по указанию пользователя (не важна, не дорабатывать).
 - ОБНОВЛЕНИЯ: _new после принятия, оригинал удаляется, запись — docs/DELETED_PLATES.md.
 - ЛИЦА: рандомизация по максимуму, БЕЗ ВЕСНУШЕК. Возраст: не старушенции, до ~40.
-- БЮСТЫ: гига, НЕ шары. Цель пользователя — максимально низко («ниже, чем кто-либо»).
-  Рабочие формулировки: heavy low-set form / full lowered line / shaped by natural gravity
-  (6/7 прошло). АГРЕССИВНАЯ версия «settled very low... stretched downward by their own
-  weight far below the collarbone» — 8/10 отклонено фильтром; низость лучше нести
-  КОМПОЗИЦИЕЙ (предплечья на опоре, сидение, верстак) + мягким шаблоном.
-  Лучшие образцы: hero_alchemist_new, hero_esther_new, hero_balcony (предплечья на балюстраде).
+- БЮСТЫ: гига, НЕ шары. Цель — максимально низкая линия («гравитация вытягивает бюст»,
+  формулировка пользователя; писать обычной фразой БЕЗ скобок-усилителей ((...)) —
+  проба на baroness/vampiress отвалена фильтром).
+  Рабочий мягкий шаблон: «Gigantic heavy low-set bust with a full lowered line, soft heavy
+  forms shaped by natural gravity...» и fallback «heavy and softly low with a full lowered line».
+  Низость несут КОМПОЗИЦИИ: предплечья на опоре (balcony), лёжа боком (divanqueen — лучшая
+  гравитация серии), сверху над сундуком (cofferkeeper), сидение, профиль-силуэт.
+  Агрессивная лексика (droop/sag/hanging/far below collarbone/stretched downward) = ~80% отказов.
 - Пол-фигуры и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file. Проверять пальцы/большие пальцы, веснушки.
 - Оружие в руках: по умолчанию без оружия.
 - ТЕКУЩАЯ ЭСТЕТИКА: супер-гига бюст, обе лямки сползли с обоих плеч,
   лица спокойные/довольные/игривые. Кадр ближе: по бёдра / в полтела.
-- ФИЛЬТР (опыт): НЕ проходит droop/sag/hanging-low лексика, young/возрастные числа,
-  sultry/reclining/leans/lap, экстремальная асимметрия. Лимит — 10 генераций за ход.
-  Референс-картинка в генераторе ПЛОХОЙ приём: стиль уплощается, формы не переносятся
-  (проба на courtesan отвалена, откачено).
-- В РАБОТЕ (следующий ход, мягкий шаблон + композиции): hero_khatun, hero_makeda,
-  hero_cofferkeeper, hero_vintner, hero_atossa, hero_heiress, hero_stairclimber,
-  hero_divanqueen, hero_astrologer (ПЕРЕГЕНЕРАЦИЯ с чисто чёрным фоном: только парапет).
-  Готово: hero_balcony. Партия обновлений 11/11 завершена ранее (см. DELETED_PLATES.md).
+- ФИЛЬТР (опыт): отказы стохастичны (~50% даже на safe-шаблонах). НЕ проходит:
+  droop/sag/hanging-low, young/возрастные числа, sultry/reclining/leans/lap,
+  экстремальная асимметрия, «courtesan» на диване, ((усиление)). Лимит — 10 генераций за ход.
+  Референс-картинка в генераторе — плохой приём (стиль уплощается), не использовать.
+- В РАБОТЕ (следующий ход, fallback-шаблон, без скобок): hero_vintner, hero_atossa,
+  hero_heiress, hero_baroness (сидя за письменным столом, предплечья плашмя),
+  hero_vampiress (сидя на краю трона, предплечья на коленях), hero_stairclimber.
+  Готово из новой серии: hero_balcony, hero_khatun, hero_makeda (полнотелая целиком —
+  на усмотрение пользователя), hero_cofferkeeper, hero_divanqueen, hero_astrologer.
+  Партия обновлений 11/11 завершена ранее (docs/DELETED_PLATES.md).
 - Норд-звезда стиля: hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
   hero_odalisque, hero_pearlqueen, hero_proud, hero_warwidow; любимая — hero_fortune.
   Акцент форм: мягкая плоть (без «гор мышц»). Одежда цельная, без лоскутов.
 
 ## Состав (подсчёт на момент записи)
-- Карт в src/assets/cards/: 255
-- Из них hero_*.jpg: 202
+- Карт в src/assets/cards/: 260
+- Из них hero_*.jpg: 207
 - Врагов в src/assets/enemies/: 8
 
 ## src/assets/cards/ — все файлы
@@ -90,6 +94,7 @@ hero_antigone.jpg
 hero_antiquarian_new.jpg
 hero_archer.jpg
 hero_ariadne.jpg
+hero_astrologer.jpg
 hero_aztec.jpg
 hero_baker.jpg
 hero_balcony.jpg
@@ -111,6 +116,7 @@ hero_chef.jpg
 hero_cleopatra.jpg
 hero_climber.jpg
 hero_clockmaker.jpg
+hero_cofferkeeper.jpg
 hero_comber.jpg
 hero_cooper.jpg
 hero_courtesan_new.jpg
@@ -120,6 +126,7 @@ hero_dahomey.jpg
 hero_dealer_new.jpg
 hero_dice.jpg
 hero_dihya.jpg
+hero_divanqueen.jpg
 hero_diver.jpg
 hero_dizzy.jpg
 hero_doll.jpg
@@ -163,6 +170,7 @@ hero_jester.jpg
 hero_kahina.jpg
 hero_kandake.jpg
 hero_keykeeper.jpg
+hero_khatun.jpg
 hero_khosrovidukht_new.jpg
 hero_kimonosmug.jpg
 hero_king.jpg
@@ -179,6 +187,7 @@ hero_lifter.jpg
 hero_lilyqueen.jpg
 hero_lookout_new.jpg
 hero_maeve.jpg
+hero_makeda.jpg
 hero_marble.jpg
 hero_marigold.jpg
 hero_martina.jpg
@@ -318,6 +327,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+fd36e88 art: hero_balcony (forearms on balustrade, lowest supported line) + pose-variety rules
 0522310 art: finish refresh batch + low-set gravity busts redo (11/11)
 be199cc art: replace alchemist/antiquarian/crowqueen/dealer/lookout/esther _new
 a633b91 art: replace angel/captain/duchess with _new (no freckles, elongated busts)
@@ -342,4 +352,3 @@ b1fd82b art: expressive faces & camera angles from modern refs, medievalized
 1edd2b2 art: diverse heroines — ethnic faces, fuller hourglass forms
 c5e8aa0 art: seated heroines batch — fence, moon, pirate, angel (10 plates)
 54b0b61 art: lush heroines in varied poses (9 plates on black)
-c31d7c8 art: varied faces & poses series (8 plates on black)
