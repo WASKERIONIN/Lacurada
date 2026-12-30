@@ -31,3 +31,11 @@
 - hero_kunigunde.jpg     -> hero_kunigunde_new.jpg
 hero_semiramis.jpg СОХРАНЁН как есть (поднятая ладонь — любимый пользователем вариант).
 hero_esther.jpg пока на месте: hero_esther_new отложена (фильтр), сделать следующим ходом.
+
+## Дополнение (партия обновлений по нововведениям)
+Оригиналы заменены версиями _new (без веснушек, вытянутые формы бюста не шарами, пустые руки):
+- hero_angel.jpg   -> hero_angel_new.jpg
+- hero_captain.jpg -> hero_captain_new.jpg
+- hero_duchess.jpg -> hero_duchess_new.jpg
+Ожидают обновлений (следующий ход): hero_alchemist, hero_antiquarian, hero_cartographer,
+hero_courtesan, hero_crowqueen, hero_dealer, hero_highness, hero_lookout (+ hero_esther_new).
