@@ -14,13 +14,17 @@
   ОРИГИНАЛ УДАЛЯЕТСЯ, запись — в docs/DELETED_PLATES.md. Непринятые _new-кандидаты не плодить.
 - РУКИ (важно, фидбек пользователя): БЕЗ ПРЕДМЕТОВ в руках и БЕЗ поднятых рук —
   перебор. Руки пустые: на бедре, плашмя на мебели/своём теле, свободно висят,
-  у виска/в волосах, на сердце. Единственное исключение — hero_semiramis
-  (поднятая ладонь, пользователем одобрена как «шикарная», не трогать).
+  у виска/в волосах, на сердце, плашмя на подлокотниках/столе/странице/ступени.
+  Единственное исключение — hero_semiramis (поднятая ладонь, одобрена пользователем).
   Старые пластины с предметами в руках не массово переделывать без запроса.
+  Книга у antiquarian — исключение по прямому запросу (композиция «читает на лестнице»).
 - ЛИЦА: рандомизация по максимуму (форма лица, нос, брови, губы, причёска, родинки,
   шрамы, мимика), НО БЕЗ ВЕСНУШЕК — гладкая чистая кожа (требование пользователя).
-- БЮСТЫ: гига, но НЕ шары — вытянутые формы: длинная капля, тяжёлый обвисший овал,
-  низкий широкий овал и т.п., неизменно большие, мягкая плоть.
+  Возраст: не старушенции; планка до ~40 допустима, главное — сочные.
+- БЮСТЫ: гига, но НЕ шары — вытянутые формы: длинная капля, тяжёлый обвисший овал и т.п.
+  Желательна ЛЁГКАЯ асимметрия формулировкой «forms at slightly different angles/heights»
+  (проходит фильтр). Экстремумы («one resting lower under its own weight», «splayed»)
+  фильтр завернул дважды. Скрещённые под бюстом руки и диванная куртизанка тоже завернуты.
 - Пол-фигуры (по пояс) и обрезанные по бёдра допустимы наравне с ростовыми
 - Каждая НОВАЯ пластина: смотреть read_file; дефектные руки/анатомию перегенерировать.
   Особо проверять большие пальцы и отсутствие веснушек.
@@ -28,16 +32,18 @@
   по умолчанию — без оружия в руках.
 - Реклайн-сцены: проверять identify (не ландшафт), ступни прятать под тканью.
 - ТЕКУЩАЯ ЭСТЕТИКА: супер-гига гипертрофированный бюст, обе лямки сползли с обоих плеч,
-  ткань сползшая сильнее (как hero_cassandra), НО лица спокойные/довольные/игривые —
-  без страдальческих гримас. Кадр ближе: по бёдра / в полтела.
+  ткань сползшая сильнее (как hero_cassandra), НО лица спокойные/довольные/игривые.
+  Кадр ближе: по бёдра / в полтела.
 - ИНДИВИДУАЛЬНОСТЬ ЛИЦ: у каждой героини свои черты (пышные губы, родинки — НЕ веснушки,
-  ямочки, кольца в носу, шрамы, разный нос/брови/причёски), мимики провокационные разные:
+  ямочки, кольца в носу, шрамы, разный нос/брови/причёски), мимики разные:
   поднятая бровь, подмигивание, язычок у губы, прикушенная губа, исподлобья, смех, «о».
-- В РАБОТЕ (обновления _new, следующий ход — мягкие формулировки): hero_alchemist_new,
-  hero_antiquarian_new (НОВАЯ женщина, та же композиция: читает на лестнице),
-  hero_cartographer_new, hero_courtesan_new, hero_crowqueen_new, hero_dealer_new,
-  hero_highness_new, hero_lookout_new; ОТЛОЖЕНО: hero_esther_new (фильтр).
-  Готово из этой партии: hero_angel_new, hero_captain_new, hero_duchess_new.
+- ФИЛЬТР (опыт): проходит шаблон «Gigantic tall elongated bust in a firm long-oval heavy
+  shape with gentle natural weight, emphatically not round spheres». НЕ проходит:
+  droop/sag/hanging-low лексика, young/возрастные числа, sultry/reclining/leans/lap,
+  экстремальная асимметрия. Лимит — 10 генераций за ход.
+- В РАБОТЕ (следующий ход, мягкий шаблон): hero_cartographer_new, hero_courtesan_new,
+  hero_highness_new. Готово из партии обновлений: angel_new, captain_new, duchess_new,
+  alchemist_new, antiquarian_new, crowqueen_new, dealer_new, lookout_new, esther_new.
 - Норд-звезда стиля: hero_tamar, hero_semiramis, hero_keykeeper, hero_matriarch,
   hero_odalisque, hero_pearlqueen, hero_proud, hero_warwidow; любимая — hero_fortune.
   Акцент форм: мягкая плоть (без «гор мышц»). Ракурсы бок/три-четверть/уровень глаз.
@@ -82,7 +88,7 @@ green_necromancer.jpg
 green_sun.jpg
 guidebook_map.jpg
 hemlet_pit.jpg
-hero_alchemist.jpg
+hero_alchemist_new.jpg
 hero_amazigh.jpg
 hero_amphora.jpg
 hero_anahita.jpg
@@ -90,7 +96,7 @@ hero_andes.jpg
 hero_angel_new.jpg
 hero_ani.jpg
 hero_antigone.jpg
-hero_antiquarian.jpg
+hero_antiquarian_new.jpg
 hero_archer.jpg
 hero_ariadne.jpg
 hero_aztec.jpg
@@ -117,9 +123,9 @@ hero_comber.jpg
 hero_cooper.jpg
 hero_courtesan.jpg
 hero_crane.jpg
-hero_crowqueen.jpg
+hero_crowqueen_new.jpg
 hero_dahomey.jpg
-hero_dealer.jpg
+hero_dealer_new.jpg
 hero_dice.jpg
 hero_dihya.jpg
 hero_diver.jpg
@@ -131,7 +137,7 @@ hero_dubious.jpg
 hero_duchess_new.jpg
 hero_duelist.jpg
 hero_egypt.jpg
-hero_esther.jpg
+hero_esther_new.jpg
 hero_eudokia.jpg
 hero_fanlady.jpg
 hero_fence.jpg
@@ -179,7 +185,7 @@ hero_leanin.jpg
 hero_levitator.jpg
 hero_lifter.jpg
 hero_lilyqueen.jpg
-hero_lookout.jpg
+hero_lookout_new.jpg
 hero_maeve.jpg
 hero_marble.jpg
 hero_marigold.jpg
@@ -320,6 +326,7 @@ src/assets/card_back.jpg
 src/assets/chamber.jpg
 
 ## История арт-партий (git log по src/assets)
+a633b91 art: replace angel/captain/duchess with _new (no freckles, elongated busts)
 44b1a79 art: empty-hands fixes (_new) + Sigrid/Kandake/Wu Zetian queens
 101b382 art: queens batch with individual faces + cleanup deletions
 f6ba855 art: _new updates (guardian/kneeling/lampkeeper/sage) + Armenian princesses + provocative faces
@@ -344,4 +351,3 @@ c5e8aa0 art: seated heroines batch — fence, moon, pirate, angel (10 plates)
 c31d7c8 art: varied faces & poses series (8 plates on black)
 9015825 art: curvaceous heroine series on black (9 plates)
 ea69a24 art: black-background hero series (foil-ready figures)
-2d176f9 art: dedupe goblin helmets & doll, wave-2 heroes

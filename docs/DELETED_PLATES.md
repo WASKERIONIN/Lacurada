@@ -39,3 +39,13 @@ hero_esther.jpg пока на месте: hero_esther_new отложена (фи
 - hero_duchess.jpg -> hero_duchess_new.jpg
 Ожидают обновлений (следующий ход): hero_alchemist, hero_antiquarian, hero_cartographer,
 hero_courtesan, hero_crowqueen, hero_dealer, hero_highness, hero_lookout (+ hero_esther_new).
+
+## Дополнение (обновления, вторая/третья попытка мягкими формулировками)
+- hero_alchemist.jpg   -> hero_alchemist_new.jpg
+- hero_antiquarian.jpg -> hero_antiquarian_new.jpg (НОВАЯ женщина, композиция «читает на лестнице» сохранена)
+- hero_crowqueen.jpg   -> hero_crowqueen_new.jpg
+- hero_dealer.jpg      -> hero_dealer_new.jpg
+- hero_lookout.jpg     -> hero_lookout_new.jpg
+- hero_esther.jpg      -> hero_esther_new.jpg (была отложена по фильтру, сделана)
+Осталось обновить (следующий ход, самый мягкий шаблон): hero_cartographer,
+hero_courtesan, hero_highness.
